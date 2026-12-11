@@ -21,7 +21,7 @@ Cuenta con un servicio auxiliar que calcula multas dependiendo de la sección de
 
 ## Servicios
 
-- Servicio principal: http://localhost:8080
+- Servicio principal: https://integradorabiblioteca-production.up.railway.app
 - Servicio auxiliar: https://multas-0lty.onrender.com
 - Bot de Telegram: @BibliotecaJim_bot
 
